@@ -1,0 +1,10 @@
+{
+  "titre": "Harley-Davidson Forty Eight ",
+  "annee": 2020,
+  "kilometrage": 2000,
+  "prix": 7900,
+  "photos": [
+    "/img/motos/harley-sportster-bobber-forty-eight-2020.jpg"
+  ],
+  "vendue": false
+}
