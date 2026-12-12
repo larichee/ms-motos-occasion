@@ -1,0 +1,11 @@
+{
+  "titre": "Harley-Davidson Nighster",
+  "annee": 2026,
+  "kilometrage": 50,
+  "prix": 11900,
+  "photo": "/img/motos/téléchargement-2-.png",
+  "photos": [
+    "/img/motos/téléchargement-3-.png"
+  ],
+  "vendue": false
+}
